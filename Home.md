@@ -73,11 +73,32 @@ pistonxvelocity:10|2|0.5|1
 | `fliptranslate[x/y/z]<velocity>`<br>Like `flip` but move in 3D space                               | speed (1) | width (1)       | shift cycle (0) | max value (1)      |
 | `flipsize[x/y/z]<velocity>`<br>Like `flip` but resize the box                                     | speed (1) | width (1)       | shift cycle (0) | max value (1)      |
 
+### Non-animation properties
+
 | name | desc                                                                                                                                |
 | ---- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| `hand` | this is a special property. It doesn't have to do with animation, but tells the game to make this cube appear in first-person mode. |
+| `hand` | make this cube appear in first-person mode |
+| `fullbright` | ignore lighting |
 
-You can combine this key name with another animation by putting both key names in a row, separated with a comma. For example: `rightarm,hand`.
+### Special skin properties
+
+These properties will allow any skin type (steve, steve layers, alex) to be used with a model.
+
+For example if you name all your layer parts with "layer" then these parts will get removed if someone uses a basic/no-layer "steve" skin with your model.
+
+Another example is if you're making a steve-sized model and want it to work on alex (thin-arms) skins then you can label your arms and legs "humanleftarm", "humanrightarm", "humanleftleg", "humanrightleg" and the plugin will convert the arm and leg sizes for you.
+
+It's a good idea to create steve-sized models with layers so that the converter will work with any of the 3 skin types.
+
+| name | desc |
+| ---- | ---- |
+| `human[left/right]arm` | steve/steve-layers -> alex |
+| `human[left/right]leg` | steve/steve-layers -> alex |
+| `layer` | steve-layers/alex -> steve |
+
+#### Conclusion
+
+You can combine any key name with another by putting both key names together separated with a comma. For example: `hand,rightarm`.
 
 You can also add your own names that are just for organization purposes, provided you properly separate them with commas.
 Consider a cube named "rightarm,layer,hand". "rightarm" gives it a right-arm type of animation, and "hand" tells the game to make this cube appear when you're in first-person view.
