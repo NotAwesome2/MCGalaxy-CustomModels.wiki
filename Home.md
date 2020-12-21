@@ -5,12 +5,12 @@
 You will use BlockBench to create/edit your model.
 You can find BlockBench here: https://blockbench.net/
 
-If you want to create a model from scratch, use "free model" type.
+If you want to create a model from scratch, use "generic model" type (called "free model" in older versions of blockbench).
 However, it is recommended to start with one of the templates found below.
 
 ## STEP TWO: Get the human model templates
 
-These templates give you a starting point using the correct type of blockbench project (free model), as well as an example of player models.
+These templates give you a starting point using the correct type of blockbench project (generic model), as well as an example of player models.
 You can download them here: https://dl.dropbox.com/s/c8gdw0y7mtaolrr/customModelTemplates.zip
 It's a zip file, so extract it to get what's inside.
 There's three different types of human models:
@@ -123,7 +123,7 @@ If you want to move or fix the pivot without moving the rest of the model, you s
 
 Because BlockBench is first and foremost a Minecraft tool, there are quite a few features in it that aren't supported in ClassiCube.
 
-- Any format other than "free model" DOES NOT work.
+- Any format other than "generic model" DOES NOT work.
 - The "Animate" tab on the top right DOES NOT work.
 - Selecting a "group" folder to rotate multiple parts or change pivots DOES NOT work.
   - As a general rule; don't select groups to do an action on multiple parts. You should instead hold ctrl and click to select each cube you want to change, then do the action.
