@@ -24,6 +24,8 @@ There's three different types of human models:
 The .zip file also comes with a matching skin for each human model.
 They are just examples to view using blockbench, but in-game you can apply whatever skin you want by changing your ClassiCube account skin or using `/skin [url of .png file]`
 
+**Important:** "mesh" type of object in models **DOES NOT** work. You must only use "cube" type. See the bottom of the guide for more disallowed features.
+
 ## STEP THREE: Upload your model to Not Awesome 2
 
 Once you're happy with your model in BlockBench, save it. DO NOT EXPORT IT! Exporting won't work!
@@ -124,6 +126,7 @@ If you want to move or fix the pivot without moving the rest of the model, you s
 Because BlockBench is first and foremost a Minecraft tool, there are quite a few features in it that aren't supported in ClassiCube.
 
 - Any format other than "generic model" DOES NOT work.
+- The "mesh" model piece type (as opposed to cube) DOES NOT work.
 - The "Animate" tab on the top right DOES NOT work.
 - Selecting a "group" folder to rotate multiple parts or change pivots DOES NOT work.
   - As a general rule; don't select groups to do an action on multiple parts. You should instead hold ctrl and click to select each cube you want to change, then do the action.
