@@ -42,7 +42,7 @@ Then in-game, use `/cm upload [yourname]+ [ctrl + v to paste url of .bbmodel her
 
 For example: `/cm upload goodly+ https://www.dropbox.com/s/lkjig2uk5h1ir3n/64x64skinTHICKarm.bbmodel?dl=0`
 
-You can also use a service like put.nu, catbox.moe, or even discord. Anything that allows you to get a DIRECT link to the .bbmodel file (so, it has to end with .bbmodel) will also work.
+You can also use a service like put.nu or catbox.moe. Anything that allows you to get a DIRECT link to the .bbmodel file (so, it has to end with .bbmodel) will also work.
 
 After you've uploaded your model, you can wear your model in-game by using `/model [yourname]+`.
 For example, if your name is goodlyay, you should use `/model goodlyay+`
